@@ -1,0 +1,72 @@
+/*
+ * Catppuccin Mocha (blue accent) for libadwaita / GTK4 apps (Nautilus, etc.).
+ * libadwaita ignores GTK themes, so this overrides its colour variables instead.
+ * Needs the dark style: gsettings set org.gnome.desktop.interface color-scheme prefer-dark
+ * Palette: https://catppuccin.com/palette
+ */
+
+:root {
+  /* accent: blue */
+  --accent-bg-color: #89b4fa;
+  --accent-fg-color: #11111b;
+  --accent-color: #89b4fa;
+
+  --destructive-bg-color: #f38ba8;
+  --destructive-fg-color: #11111b;
+  --destructive-color: #f38ba8;
+
+  --success-bg-color: #a6e3a1;
+  --success-fg-color: #11111b;
+  --success-color: #a6e3a1;
+
+  --warning-bg-color: #f9e2af;
+  --warning-fg-color: #11111b;
+  --warning-color: #f9e2af;
+
+  --error-bg-color: #f38ba8;
+  --error-fg-color: #11111b;
+  --error-color: #f38ba8;
+
+  /* base surfaces */
+  --window-bg-color: #1e1e2e;
+  --window-fg-color: #cdd6f4;
+
+  --view-bg-color: #1e1e2e;
+  --view-fg-color: #cdd6f4;
+
+  --headerbar-bg-color: #181825;
+  --headerbar-fg-color: #cdd6f4;
+  --headerbar-border-color: #cdd6f4;
+  --headerbar-backdrop-color: #1e1e2e;
+  --headerbar-shade-color: rgb(0 0 0 / 36%);
+  --headerbar-darker-shade-color: rgb(0 0 0 / 90%);
+
+  --sidebar-bg-color: #181825;
+  --sidebar-fg-color: #cdd6f4;
+  --sidebar-backdrop-color: #181825;
+  --sidebar-border-color: #11111b;
+  --sidebar-shade-color: rgb(0 0 0 / 25%);
+
+  --secondary-sidebar-bg-color: #181825;
+  --secondary-sidebar-fg-color: #cdd6f4;
+  --secondary-sidebar-backdrop-color: #181825;
+  --secondary-sidebar-border-color: #11111b;
+  --secondary-sidebar-shade-color: rgb(0 0 0 / 25%);
+
+  --card-bg-color: #313244;
+  --card-fg-color: #cdd6f4;
+  --card-shade-color: rgb(0 0 0 / 36%);
+
+  --dialog-bg-color: #1e1e2e;
+  --dialog-fg-color: #cdd6f4;
+
+  --popover-bg-color: #313244;
+  --popover-fg-color: #cdd6f4;
+  --popover-shade-color: rgb(0 0 0 / 25%);
+
+  --thumbnail-bg-color: #313244;
+  --thumbnail-fg-color: #cdd6f4;
+
+  --shade-color: rgb(0 0 0 / 25%);
+  --scrollbar-outline-color: rgb(0 0 0 / 50%);
+}

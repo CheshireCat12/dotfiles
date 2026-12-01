@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# Install the Flat-Remix-Blue-Dark icon theme (used by waybar/wofi).
+# Install the Flat-Remix-Blue-Dark icon theme (used by waybar/wofi) and
+# switch GTK/libadwaita apps to the dark style (the gtk package's Catppuccin
+# Mocha colours assume dark).
 set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
 
@@ -16,4 +18,5 @@ fi
 
 if command -v gsettings >/dev/null; then
     gsettings set org.gnome.desktop.interface icon-theme Flat-Remix-Blue-Dark || true
+    gsettings set org.gnome.desktop.interface color-scheme prefer-dark || true
 fi

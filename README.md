@@ -41,7 +41,7 @@ stow -D -t ~ nvim             # unlink a package
 | `hyprland` | `scripts/hyprland.sh` | Hyprland, portals, polkit agent, hyprpaper/idle/lock/shot from the [lionheartp/Hyprland](https://copr.fedorainfracloud.org/coprs/lionheartp/Hyprland) COPR, plus waybar, wofi, swaync, applets; SDDM if no login manager |
 | `codecs`   | `scripts/codecs.sh`   | multimedia codecs, full ffmpeg, VA-API (Intel/AMD), optional Nvidia, OpenH264 |
 | `zsh`      | `scripts/zsh.sh`      | oh-my-zsh (unattended), powerlevel10k, plugins, `chsh` to zsh |
-| `icons`    | `scripts/icons.sh`    | Flat-Remix-Blue-Dark icon theme |
+| `icons`    | `scripts/icons.sh`    | Flat-Remix-Blue-Dark icon theme, dark GTK/libadwaita style |
 | `stow`     | `scripts/stow.sh`     | symlinks every package into `$HOME` |
 
 ## Hyprland
@@ -72,6 +72,7 @@ Each step can be run again safely. If a real file is in the way of a symlink,
 | `kitty`      | `~/.config/kitty/` (keymaps in [docs/kitty.md](docs/kitty.md)) |
 | `nvim`       | `~/.config/nvim/` (lazy.nvim, bootstraps itself on first launch) |
 | `eza`        | `~/.config/eza/theme.yml` (catppuccin) |
+| `gtk`        | `~/.config/gtk-4.0/gtk.css` (catppuccin mocha for libadwaita apps, e.g. Nautilus) |
 | `yazi`       | `~/.config/yazi/theme.toml` (catppuccin mocha, blue accent + mocha syntax theme) |
 | `fonts`      | `~/.local/share/fonts/` (JetBrainsMono and CaskaydiaMono Nerd Fonts) |
 | `wallpapers` | `~/.local/share/wallpapers/` |

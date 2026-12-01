@@ -9,7 +9,7 @@
 #   hyprland  Hyprland + Wayland desktop from the lionheartp/Hyprland COPR (Fedora 44+)
 #   codecs    multimedia codecs + hardware video decoding
 #   zsh       oh-my-zsh, powerlevel10k, plugins, default shell
-#   icons     Flat-Remix-Blue-Dark icon theme
+#   icons     Flat-Remix-Blue-Dark icon theme, dark GTK style
 #   stow      symlink every config package into $HOME
 #
 # Options:
