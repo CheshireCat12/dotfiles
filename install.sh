@@ -5,7 +5,7 @@
 #
 # Steps (run in this order; default = all):
 #   repos     RPM Fusion, Terra, Flathub, COPRs, dnf tuning
-#   packages  base CLI tools, kitty, neovim, firefox
+#   packages  base CLI tools, kitty, neovim, yazi, firefox
 #   hyprland  Hyprland + Wayland desktop from the lionheartp/Hyprland COPR (Fedora 44+)
 #   codecs    multimedia codecs + hardware video decoding
 #   zsh       oh-my-zsh, powerlevel10k, plugins, default shell

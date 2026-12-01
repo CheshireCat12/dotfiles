@@ -37,7 +37,7 @@ stow -D -t ~ nvim             # unlink a package
 | Step       | Script                | What it does |
 | :--------- | :-------------------- | :----------- |
 | `repos`    | `scripts/repos.sh`    | dnf tuning, RPM Fusion, Terra, Flathub, `kylegospo/preload` COPR |
-| `packages` | `scripts/packages.sh` | base CLI tools, kitty, neovim, firefox |
+| `packages` | `scripts/packages.sh` | base CLI tools, kitty, neovim, yazi (Terra), firefox |
 | `hyprland` | `scripts/hyprland.sh` | Hyprland, portals, polkit agent, hyprpaper/idle/lock/shot from the [lionheartp/Hyprland](https://copr.fedorainfracloud.org/coprs/lionheartp/Hyprland) COPR, plus waybar, wofi, swaync, applets; SDDM if no login manager |
 | `codecs`   | `scripts/codecs.sh`   | multimedia codecs, full ffmpeg, VA-API (Intel/AMD), optional Nvidia, OpenH264 |
 | `zsh`      | `scripts/zsh.sh`      | oh-my-zsh (unattended), powerlevel10k, plugins, `chsh` to zsh |
@@ -72,6 +72,7 @@ Each step can be run again safely. If a real file is in the way of a symlink,
 | `kitty`      | `~/.config/kitty/` (keymaps in [docs/kitty.md](docs/kitty.md)) |
 | `nvim`       | `~/.config/nvim/` (lazy.nvim, bootstraps itself on first launch) |
 | `eza`        | `~/.config/eza/theme.yml` (catppuccin) |
+| `yazi`       | `~/.config/yazi/theme.toml` (catppuccin mocha, blue accent + mocha syntax theme) |
 | `fonts`      | `~/.local/share/fonts/` (JetBrainsMono and CaskaydiaMono Nerd Fonts) |
 | `wallpapers` | `~/.local/share/wallpapers/` |
 | `hyprland`   | `~/.config/hypr/hyprland.lua` |
@@ -89,6 +90,6 @@ Packages are stowed with `--no-folding`, so several packages can share
 
 - [ ] check quickshell to unify hyprland
 - [ ] check herdr
-- [ ] check yazi
+- [x] check yazi
 - [ ] try to unify keybindings
 - [ ] update nvim config
