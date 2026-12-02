@@ -5,7 +5,7 @@
 #
 # Steps (run in this order; default = all):
 #   repos     RPM Fusion, Terra, Flathub, COPRs, dnf tuning
-#   packages  base CLI tools, kitty, neovim, yazi, firefox, uv
+#   packages  base CLI tools, kitty, neovim, yazi, firefox, uv, tmux + TPM
 #   hyprland  Hyprland + Wayland desktop from the lionheartp/Hyprland COPR (Fedora 44+)
 #   codecs    multimedia codecs + hardware video decoding
 #   docker    Docker engine + compose, service enabled, user in docker group
