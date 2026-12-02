@@ -5,9 +5,10 @@
 #
 # Steps (run in this order; default = all):
 #   repos     RPM Fusion, Terra, Flathub, COPRs, dnf tuning
-#   packages  base CLI tools, kitty, neovim, yazi, firefox
+#   packages  base CLI tools, kitty, neovim, yazi, firefox, uv
 #   hyprland  Hyprland + Wayland desktop from the lionheartp/Hyprland COPR (Fedora 44+)
 #   codecs    multimedia codecs + hardware video decoding
+#   docker    Docker engine + compose, service enabled, user in docker group
 #   zsh       oh-my-zsh, powerlevel10k, plugins, default shell
 #   icons     Flat-Remix-Blue-Dark icon theme, dark GTK style
 #   stow      symlink every config package into $HOME
@@ -28,7 +29,7 @@ DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 export DOTFILES_DIR
 source "$DOTFILES_DIR/scripts/lib.sh"
 
-ALL_STEPS=(repos packages hyprland codecs zsh icons stow)
+ALL_STEPS=(repos packages hyprland codecs docker zsh icons stow)
 GPU=intel
 NVIDIA=""
 STEPS=()
@@ -64,7 +65,7 @@ fi
 
 if [[ " ${STEPS[*]} " == *" hyprland "* ]] && (( $(rpm -E %fedora) < 44 )); then
     error "The hyprland step needs Fedora 44+ (you have Fedora $(rpm -E %fedora))."
-    error "Upgrade Fedora first, or skip it: ./install.sh repos packages codecs zsh icons stow"
+    error "Upgrade Fedora first, or skip it: ./install.sh repos packages codecs docker zsh icons stow"
     exit 1
 fi
 
@@ -78,6 +79,7 @@ for step in "${STEPS[@]}"; do
         packages) bash "$DOTFILES_DIR/scripts/packages.sh" ;;
         hyprland) bash "$DOTFILES_DIR/scripts/hyprland.sh" ;;
         codecs)   bash "$DOTFILES_DIR/scripts/codecs.sh" "$GPU" "$NVIDIA" ;;
+        docker)   bash "$DOTFILES_DIR/scripts/docker.sh" ;;
         zsh)      bash "$DOTFILES_DIR/scripts/zsh.sh" ;;
         icons)    bash "$DOTFILES_DIR/scripts/icons.sh" ;;
         stow)     bash "$DOTFILES_DIR/scripts/stow.sh" ;;

@@ -6,7 +6,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
 BASE_PKGS=(
     git stow curl wget zip unzip gcc cmake make npm
     zsh vim neovim kitty bat eza ripgrep fd-find
-    firefox btop fastfetch flatpak yazi
+    firefox btop fastfetch flatpak yazi uv
 )
 # gnome-tweaks requires gnome-shell (and so GDM + most of GNOME): only add it
 # when GNOME is already installed, e.g. on Fedora Workstation.
