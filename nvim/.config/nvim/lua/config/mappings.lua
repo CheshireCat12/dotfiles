@@ -30,11 +30,7 @@ vim.keymap.set(
 vim.keymap.set("n", "<C-d>", "<C-d>zz", { desc = "Scroll down and center" })
 vim.keymap.set("n", "<C-u>", "<C-u>zz", { desc = "Scroll up and center" })
 
--- Navigate vim panes better
-vim.keymap.set("n", "<C-k>", "<C-w>k", { desc = "Focus upper window" })
-vim.keymap.set("n", "<C-j>", "<C-w>j", { desc = "Focus lower window" })
-vim.keymap.set("n", "<C-h>", "<C-w>h", { desc = "Focus left window" })
-vim.keymap.set("n", "<C-l>", "<C-w>l", { desc = "Focus right window" })
+-- Ctrl + h/j/k/l move between splits and tmux panes: see plugins/nvim-tmux-navigator.lua
 
 -- Resize panes
 vim.keymap.set("n", "<C-Left>", "<cmd>vertical resize +5<CR>", { remap = true, desc = "Increase vertical size" })
