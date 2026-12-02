@@ -74,7 +74,7 @@ Each step can be run again safely. If a real file is in the way of a symlink,
 | `nvim`       | `~/.config/nvim/` (lazy.nvim, bootstraps itself on first launch) |
 | `eza`        | `~/.config/eza/theme.yml` (catppuccin) |
 | `gtk`        | `~/.config/gtk-4.0/gtk.css` (catppuccin mocha for libadwaita apps, e.g. Nautilus) |
-| `yazi`       | `~/.config/yazi/theme.toml` (catppuccin mocha, blue accent + mocha syntax theme) |
+| `yazi`       | `~/.config/yazi/` (catppuccin mocha theme; text and code files open in nvim) |
 | `fonts`      | `~/.local/share/fonts/` (JetBrainsMono and CaskaydiaMono Nerd Fonts) |
 | `wallpapers` | `~/.local/share/wallpapers/` |
 | `hyprland`   | `~/.config/hypr/hyprland.lua` |

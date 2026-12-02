@@ -1,0 +1,19 @@
+# Open text and code files in Neovim instead of $EDITOR (nano on Fedora).
+# Only the settings below are changed; everything else keeps yazi's defaults.
+
+[opener]
+edit = [
+	{ run = "nvim %s", desc = "nvim", block = true, for = "unix" },
+]
+
+[open]
+# yazi already sends text/* and JSON/JavaScript to "edit" by MIME type.
+# These rules also catch code files whose MIME type is guessed wrong
+# (e.g. .ts is detected as an MPEG video stream) or as application/*.
+prepend_rules = [
+	{ url = "*.{txt,md,markdown,rst,org,log,csv,tsv}", use = [ "edit", "reveal" ] },
+	{ url = "*.{py,pyi,ipynb,c,h,cc,cpp,cxx,hpp,hh,rs,go,java,kt,lua,rb,php,pl,r,jl,zig,swift,cs}", use = [ "edit", "reveal" ] },
+	{ url = "*.{js,mjs,cjs,ts,mts,cts,jsx,tsx,vue,svelte,html,htm,css,scss,sass,less}", use = [ "edit", "reveal" ] },
+	{ url = "*.{sh,bash,zsh,fish,ps1,sql,json,jsonc,yaml,yml,toml,ini,cfg,conf,env,xml,tex,bib,nix,cmake,mk,dockerfile}", use = [ "edit", "reveal" ] },
+	{ url = "{Makefile,Dockerfile,Containerfile,CMakeLists.txt,.gitignore,.editorconfig}", use = [ "edit", "reveal" ] },
+]
