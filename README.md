@@ -37,7 +37,7 @@ stow -D -t ~ nvim             # unlink a package
 | Step       | Script                | What it does |
 | :--------- | :-------------------- | :----------- |
 | `repos`    | `scripts/repos.sh`    | dnf tuning, RPM Fusion, Terra, Flathub, `kylegospo/preload` COPR |
-| `packages` | `scripts/packages.sh` | base CLI tools, kitty, neovim, yazi (Terra), firefox, uv, tmux + [TPM](https://github.com/tmux-plugins/tpm) |
+| `packages` | `scripts/packages.sh` | base CLI tools, kitty, neovim, yazi (Terra), firefox, uv, pip, tmux + [TPM](https://github.com/tmux-plugins/tpm) |
 | `hyprland` | `scripts/hyprland.sh` | Hyprland, portals, polkit agent, hyprpaper/idle/lock/shot from the [lionheartp/Hyprland](https://copr.fedorainfracloud.org/coprs/lionheartp/Hyprland) COPR, plus waybar, wofi, swaync, applets; SDDM if no login manager |
 | `codecs`   | `scripts/codecs.sh`   | multimedia codecs, full ffmpeg, VA-API (Intel/AMD), optional Nvidia, OpenH264 |
 | `docker`   | `scripts/docker.sh`   | Docker (`moby-engine` + `docker-compose`), enables the service, adds you to the `docker` group |
