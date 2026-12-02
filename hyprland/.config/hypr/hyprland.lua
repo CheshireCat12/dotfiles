@@ -180,8 +180,8 @@ hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 
 -- Previous / next workspace (including empty ones)
-hl.bind(mainMod .. " + SHIFT + H", hl.dsp.focus({ workspace = "r-1" }))
-hl.bind(mainMod .. " + SHIFT + L", hl.dsp.focus({ workspace = "r+1" }))
+hl.bind(mainMod .. " + H", hl.dsp.focus({ workspace = "r-1" }))
+hl.bind(mainMod .. " + L", hl.dsp.focus({ workspace = "r+1" }))
 
 -- Screenshots
 hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m window"))
@@ -191,8 +191,8 @@ hl.bind("SHIFT + Print", hl.dsp.exec_cmd("hyprshot -m region"))
 hl.bind(mainMod .. " + SHIFT + CTRL + L", hl.dsp.exec_cmd("hyprlock"))
 
 -- Move focus
-hl.bind(mainMod .. " + H", hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + L", hl.dsp.focus({ direction = "right" }))
+hl.bind(mainMod .. " + SHIFT + H", hl.dsp.focus({ direction = "left" }))
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + up", hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + down", hl.dsp.focus({ direction = "down" }))
 
